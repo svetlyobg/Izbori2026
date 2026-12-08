@@ -1,3 +1,58 @@
+# Izbori2026
+
+![License](https://img.shields.io/github/license/svetlyobg/Izbori2026)
+![GitHub repo size](https://img.shields.io/github/repo-size/svetlyobg/Izbori2026)
+![GitHub top language](https://img.shields.io/github/languages/top/svetlyobg/Izbori2026)
+![GitHub language count](https://img.shields.io/github/languages/count/svetlyobg/Izbori2026)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/svetlyobg/Izbori2026)
+![GitHub issues](https://img.shields.io/github/issues/svetlyobg/Izbori2026)
+![Twitter Follow](https://img.shields.io/twitter/follow/svkosev?style=social)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/svetlozar-kosev-m-sc-it-278058144/)
+
+[Български](#български) · [English](#english)
+
+## Български
+
+Материали и документи за изборите за народни представители на 19.04.2026 г. в РИК 07 Габрово: решения и заповеди на общините Габрово, Севлиево, Дряново и Трявна, приложения (xlsx) със съставите на СИК, материали на ЦИК, линкове и новини.
+
+### Структура
+
+```
+Izbori2026/
+├── Габрово/     решения, заповеди и приложения за община Габрово
+├── Дряново/     решения, заповеди и приложения за община Дряново
+├── Материали/   наръчник за изборен ден
+│   └── ЦИК/     таблици на ЦИК (адреси и брой избиратели по секции)
+├── Севлиево/    решения, заповеди и приложения за община Севлиево
+├── Трявна/      решения, заповеди и приложения за община Трявна
+├── LICENSE
+└── README.md
+```
+
+Новините и линковете са в раздела [Новини](#новини) по-долу. Лиценз: [MIT](LICENSE).
+
+## English
+
+Materials and documents for the Bulgarian parliamentary elections of 19 April 2026 in Regional Election Commission (RIK) 07 Gabrovo: decisions and orders of the municipalities of Gabrovo, Sevlievo, Dryanovo and Tryavna, spreadsheets with the section election commission (SIK) members, Central Election Commission (CIK) materials, links and news. The documents and the news section below are in Bulgarian.
+
+### Structure
+
+```
+Izbori2026/
+├── Габрово/     decisions, orders and annexes for Gabrovo municipality
+├── Дряново/     decisions, orders and annexes for Dryanovo municipality
+├── Материали/   election-day handbook
+│   └── ЦИК/     CIK tables (section addresses and voter counts)
+├── Севлиево/    decisions, orders and annexes for Sevlievo municipality
+├── Трявна/      decisions, orders and annexes for Tryavna municipality
+├── LICENSE
+└── README.md
+```
+
+License: [MIT](LICENSE).
+
+---
+
 # Новини
 
 __24 март__ - [Назначаване на членовете на СИК за община Габрово - 1](/Габрово/Решение_39-1.pdf)
